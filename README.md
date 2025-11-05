@@ -2,36 +2,6 @@
 
 This is a simple express server where a user can register, login, and search by username or fullname.
 
-## To Run the Project Locally
-
-1. Clone the Repository:
-     ```bash
-          git clone https://github.com/VishalChaudhary01/backend-task
-          cd ShopNow
-     ```
-
-2. Install Dependencies:
-     ```bash
-          npm install
-     ```
-
-3. Set Up Environment Variables:
-
-     - Copy .env.example to .env:
-          ```bash
-               cp .env.example .env
-          ```
-
-     - Update the .env file:
-          ```bash
-          PORT=3000
-          MONGODB_URI=your mongo db uri
-          NODE_ENV=development
-          COOKIE_SECRET=your-secret-key
-          JWT_SECRET=your-secret-key
-          COOKIE_NAME=backend-task
-          ```
-
 4. Run the server:
      ```bash
           npm run dev
