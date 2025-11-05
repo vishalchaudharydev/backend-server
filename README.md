@@ -2,6 +2,8 @@
 
 This is a simple express server where a user can register, login, and search by username or fullname.
 
+This is only for testing prs
+
 ## To Run the Project Locally
 
 1. Clone the Repository:
