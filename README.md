@@ -4,12 +4,6 @@ This is a simple express server where a user can register, login, and search by 
 
 ## To Run the Project Locally
 
-1. Clone the Repository:
-     ```bash
-          git clone https://github.com/VishalChaudhary01/backend-task
-          cd ShopNow
-     ```
-
 2. Install Dependencies:
      ```bash
           npm install
